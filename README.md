@@ -35,6 +35,12 @@ This project analyzes retail transaction data to understand customer demographic
 
 ## How to Run This Project
 
-1. **Clone the repository:**
-   ```bash
-git clone [https://github.com/AyamRaturi/customer-behavior-analysis.git](https://github.com/AyamRaturi/customer-behavior-analysis.git)
+1. **Clone the repository:** Run `git clone https://github.com/AyamRaturi/customer-behavior-analysis.git` in your terminal.
+2. **Run the Python Notebook:** Open `Customer_Shopping_Behavior_Analysis.ipynb` in Jupyter Notebook, update your local PostgreSQL credentials in the connection cell, and run all cells to clean the data and load it into PostgreSQL.
+3. **Execute SQL Queries:** Open `customer_behavior_sql_queries.sql` in pgAdmin 4 to run the business analysis queries.
+4. **View Dashboard:** Open `customer_behavior_dashboard.pbix` in Power BI Desktop to explore the interactive visuals.
+
+## Author
+
+**Ayam Raturi**  
+[GitHub](https://github.com/AyamRaturi) | [LinkedIn](https://www.linkedin.com/in/ayamraturi)
